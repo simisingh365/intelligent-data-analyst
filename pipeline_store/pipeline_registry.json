@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "path": "D:\\IDA\\pipeline_store\\pipeline_registry.json",
+  "by_pipeline_hash": {
+    "ce86fc2cde7efb9322a26a93b74cf115188254958f9461d0c2cc0971c6c4b5a8": {
+      "pipeline_hash": "ce86fc2cde7efb9322a26a93b74cf115188254958f9461d0c2cc0971c6c4b5a8",
+      "target": "latest",
+      "target_dataset_id": "raw_2669fbb7",
+      "active_dataset_id": "raw_2669fbb7",
+      "model_dataset_id": "raw_2669fbb7",
+      "inputs": [],
+      "lineage": [
+        {
+          "id": "raw_2669fbb7",
+          "label": "churn_data.csv",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "parent_ids": [],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "91cd5ee5a60350600e46670a1094460bc29fd103d2180ed2e0b343c5604a0516",
+          "source": "D:\\IDA\\data\\churn_data.csv",
+          "transform_kind": null,
+          "transform_hash": null,
+          "created_at": "2026-02-19T06:02:47.474694+00:00",
+          "created_by": "User"
+        }
+      ],
+      "nodes": {
+        "raw_2669fbb7": {
+          "id": "raw_2669fbb7",
+          "label": "churn_data.csv",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "91cd5ee5a60350600e46670a1094460bc29fd103d2180ed2e0b343c5604a0516",
+          "parent_ids": [],
+          "created_ts": 1771480967.474695,
+          "created_at": "2026-02-19T06:02:47.474694+00:00",
+          "created_by": "User",
+          "provenance": {
+            "source_type": "file",
+            "source": "D:\\IDA\\data\\churn_data.csv",
+            "source_label": "sample",
+            "original_name": "churn_data.csv"
+          },
+          "artifacts": {}
+        }
+      },
+      "edges": [],
+      "ui": {
+        "hidden_ids": [],
+        "deleted_ids": []
+      },
+      "updated_ts": 1771480967.4756963,
+      "signature": "e7498f34a8888c8bd6e02ffd6d6f9126b2c18c9f",
+      "created_ts": 1771333835.142042
+    },
+    "4186bee85655ce17cdaf3e9d40aa1f2044c5be239c75fed54df03f08109cee81": {
+      "pipeline_hash": "4186bee85655ce17cdaf3e9d40aa1f2044c5be239c75fed54df03f08109cee81",
+      "target": "all",
+      "target_dataset_id": null,
+      "active_dataset_id": "raw_a3e85612",
+      "model_dataset_id": "raw_a3e85612",
+      "inputs": [],
+      "lineage": [
+        {
+          "id": "raw_a3e85612",
+          "label": "data_raw",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "parent_ids": [],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+          "source": "D:\\IDA\\data\\churn_data.csv",
+          "transform_kind": null,
+          "transform_hash": null,
+          "created_at": "2026-02-18T09:19:55.784110+00:00",
+          "created_by": "bootstrap"
+        }
+      ],
+      "nodes": {
+        "raw_a3e85612": {
+          "id": "raw_a3e85612",
+          "label": "data_raw",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+          "parent_ids": [],
+          "created_ts": 1771406395.7841108,
+          "created_at": "2026-02-18T09:19:55.784110+00:00",
+          "created_by": "bootstrap",
+          "provenance": {
+            "source_type": "file",
+            "source": "D:\\IDA\\data\\churn_data.csv",
+            "source_label": "sample",
+            "original_name": "churn_data.csv"
+          },
+          "artifacts": {
+            "eda_reports": {
+              "turn_idx": 0,
+              "created_ts": 1771406433.8406537
+            }
+          }
+        }
+      },
+      "edges": [],
+      "ui": {
+        "hidden_ids": [],
+        "deleted_ids": []
+      },
+      "updated_ts": 1771406433.8406537,
+      "signature": "5fd3d379529caa7f9d7e97f5a239116fc246b6cf",
+      "created_ts": 1771406433.8406537
+    },
+    "698250f28a6a17de2cc131d46e9252f38286cfc36ce0225e23e4168ca134d540": {
+      "pipeline_hash": "698250f28a6a17de2cc131d46e9252f38286cfc36ce0225e23e4168ca134d540",
+      "target": "all",
+      "target_dataset_id": null,
+      "active_dataset_id": "wrangled_ba1fe00c",
+      "model_dataset_id": "wrangled_ba1fe00c",
+      "inputs": [],
+      "lineage": [
+        {
+          "id": "raw_a3e85612",
+          "label": "data_raw",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "parent_ids": [],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+          "source": "D:\\IDA\\data\\churn_data.csv",
+          "transform_kind": null,
+          "transform_hash": null,
+          "created_at": "2026-02-18T09:19:55.784110+00:00",
+          "created_by": "bootstrap"
+        },
+        {
+          "id": "wrangled_ba1fe00c",
+          "label": "data_wrangled",
+          "stage": "wrangled",
+          "shape": [
+            5,
+            2
+          ],
+          "parent_ids": [
+            "raw_a3e85612"
+          ],
+          "schema_hash": "4bff91f03579fbe1bc1b1bcf491aa09319e66421ebb98f420a4d7107c1ecf664",
+          "fingerprint": "7c6af00c6113ef415d607a292c45703c10443a67739ddad79fd928acf317c041",
+          "source": null,
+          "transform_kind": "python_function",
+          "transform_hash": "e586906377391930b0ec83c95d13f28fa31caa31e27d57e8d52826a82c7e2dc8",
+          "created_at": "2026-02-18T09:25:20.282977+00:00",
+          "created_by": "Data_Wrangling_Agent"
+        }
+      ],
+      "nodes": {
+        "raw_a3e85612": {
+          "id": "raw_a3e85612",
+          "label": "data_raw",
+          "stage": "raw",
+          "shape": [
+            7043,
+            21
+          ],
+          "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+          "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+          "parent_ids": [],
+          "created_ts": 1771406395.7841108,
+          "created_at": "2026-02-18T09:19:55.784110+00:00",
+          "created_by": "bootstrap",
+          "provenance": {
+            "source_type": "file",
+            "source": "D:\\IDA\\data\\churn_data.csv",
+            "source_label": "sample",
+            "original_name": "churn_data.csv"
+          },
+          "artifacts": {
+            "eda_reports": {
+              "turn_idx": 0,
+              "created_ts": 1771406433.8406537
+            }
+          }
+        },
+        "wrangled_ba1fe00c": {
+          "id": "wrangled_ba1fe00c",
+          "label": "data_wrangled",
+          "stage": "wrangled",
+          "shape": [
+            5,
+            2
+          ],
+          "schema_hash": "4bff91f03579fbe1bc1b1bcf491aa09319e66421ebb98f420a4d7107c1ecf664",
+          "fingerprint": "7c6af00c6113ef415d607a292c45703c10443a67739ddad79fd928acf317c041",
+          "parent_ids": [
+            "raw_a3e85612"
+          ],
+          "created_ts": 1771406720.2829773,
+          "created_at": "2026-02-18T09:25:20.282977+00:00",
+          "created_by": "Data_Wrangling_Agent",
+          "provenance": {
+            "source_type": "agent",
+            "transform": {
+              "kind": "python_function",
+              "code_sha256": "e586906377391930b0ec83c95d13f28fa31caa31e27d57e8d52826a82c7e2dc8",
+              "function_name": "data_wrangler",
+              "function_code": "# Disclaimer: This function was generated by AI. Please review before using.\n# Agent Name: data_wrangling_agent\n# Time Created: 2026-02-18 14:55:08\n\ndef data_wrangler(data_list):\n    import pandas as pd\n\n    # Ensure input is a list of DataFrames\n    if not isinstance(data_list, list):\n        data_list = [data_list]\n    \n    # Take the main dataset\n    df = data_list[0].copy()\n\n    # Convert 'TotalCharges' to numeric (some entries may be empty strings or non-numeric, handled with errors='coerce')\n    df['TotalCharges'] = pd.to_numeric(df['TotalCharges'], errors='coerce')\n\n    # Define the product columns (services offered by the company)\n    product_cols = [\n        'PhoneService', 'MultipleLines', 'InternetService', \n        'OnlineSecurity', 'OnlineBackup', 'DeviceProtection', \n        'TechSupport', 'StreamingTV', 'StreamingMovies'\n    ]\n\n    # Initialize a dictionary to store total sales per product\n    sales_by_product = {}\n\n    for col in product_cols:\n        # Sum of total charges for customers who have this product ('Yes')\n        sales = df[df[col] == 'Yes']['TotalCharges'].sum()\n        sales_by_product[col] = sales\n\n    # Convert the dictionary into a DataFrame\n    sales_df = pd.DataFrame(sales_by_product.items(), columns=['Product', 'TotalSales'])\n\n    # Sort by sales in descending order and select top 5 products\n    sales_df = sales_df.sort_values(by='TotalSales', ascending=False).head()\n\n    return sales_df"
+            }
+          },
+          "artifacts": {
+            "eda_reports": {
+              "turn_idx": 1,
+              "created_ts": 1771406782.225795
+            }
+          }
+        }
+      },
+      "edges": [
+        {
+          "source": "raw_a3e85612",
+          "target": "wrangled_ba1fe00c"
+        }
+      ],
+      "ui": {
+        "hidden_ids": [],
+        "deleted_ids": []
+      },
+      "updated_ts": 1771406782.2298396,
+      "signature": "2dc4bc3ed85fd4d45c0827dda091b19f78f7beba",
+      "created_ts": 1771406782.2298396
+    }
+  },
+  "updated_ts": 1771480967.4756963
+}

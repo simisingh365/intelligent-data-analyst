@@ -1,0 +1,49 @@
+{
+  "pipeline_hash": "698250f28a6a17de2cc131d46e9252f38286cfc36ce0225e23e4168ca134d540",
+  "active_dataset_id": "wrangled_ba1fe00c",
+  "model_dataset_id": "wrangled_ba1fe00c",
+  "target": "model",
+  "target_dataset_id": "wrangled_ba1fe00c",
+  "inputs": [
+    "raw_a3e85612"
+  ],
+  "lineage": [
+    {
+      "id": "raw_a3e85612",
+      "label": "data_raw",
+      "stage": "raw",
+      "shape": [
+        7043,
+        21
+      ],
+      "parent_ids": [],
+      "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+      "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+      "source": "D:\\IDA\\data\\churn_data.csv",
+      "transform_kind": null,
+      "transform_hash": null,
+      "created_at": "2026-02-18T09:19:55.784110+00:00",
+      "created_by": "bootstrap"
+    },
+    {
+      "id": "wrangled_ba1fe00c",
+      "label": "data_wrangled",
+      "stage": "wrangled",
+      "shape": [
+        5,
+        2
+      ],
+      "parent_ids": [
+        "raw_a3e85612"
+      ],
+      "schema_hash": "4bff91f03579fbe1bc1b1bcf491aa09319e66421ebb98f420a4d7107c1ecf664",
+      "fingerprint": "7c6af00c6113ef415d607a292c45703c10443a67739ddad79fd928acf317c041",
+      "source": null,
+      "transform_kind": "python_function",
+      "transform_hash": "e586906377391930b0ec83c95d13f28fa31caa31e27d57e8d52826a82c7e2dc8",
+      "created_at": "2026-02-18T09:25:20.282977+00:00",
+      "created_by": "Data_Wrangling_Agent"
+    }
+  ],
+  "saved_at": "2026-02-18T09:26:22.217059+00:00"
+}

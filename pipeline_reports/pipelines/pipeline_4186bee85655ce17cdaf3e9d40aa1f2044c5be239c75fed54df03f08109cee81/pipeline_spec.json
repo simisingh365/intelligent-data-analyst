@@ -1,0 +1,28 @@
+{
+  "pipeline_hash": "4186bee85655ce17cdaf3e9d40aa1f2044c5be239c75fed54df03f08109cee81",
+  "active_dataset_id": "raw_a3e85612",
+  "model_dataset_id": "raw_a3e85612",
+  "target": "model",
+  "target_dataset_id": "raw_a3e85612",
+  "inputs": [],
+  "lineage": [
+    {
+      "id": "raw_a3e85612",
+      "label": "data_raw",
+      "stage": "raw",
+      "shape": [
+        7043,
+        21
+      ],
+      "parent_ids": [],
+      "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+      "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+      "source": "D:\\IDA\\data\\churn_data.csv",
+      "transform_kind": null,
+      "transform_hash": null,
+      "created_at": "2026-02-18T09:19:55.784110+00:00",
+      "created_by": "bootstrap"
+    }
+  ],
+  "saved_at": "2026-02-18T09:20:33.840653+00:00"
+}

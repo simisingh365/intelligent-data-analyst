@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "path": "D:\\IDA\\pipeline_store\\pipeline_studio_artifact_store.json",
+  "by_fingerprint": {
+    "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595": {
+      "fingerprint": "564787b749cb8bd662dde8bf7a799529ea5254e9b40720b9913458cb6ee1d595",
+      "schema_hash": "d87f789b3468ae410d71a79988609eb0bf1115cbadcb88f68f7fd9af0bcb02cf",
+      "stage": "raw",
+      "label": "data_raw",
+      "last_dataset_id": "raw_a3e85612",
+      "updated_ts": 1771406433.8406537,
+      "artifacts": {
+        "eda_reports": {
+          "reports": {},
+          "turn_idx": 0,
+          "created_ts": 1771406433.8406537
+        }
+      }
+    },
+    "7c6af00c6113ef415d607a292c45703c10443a67739ddad79fd928acf317c041": {
+      "fingerprint": "7c6af00c6113ef415d607a292c45703c10443a67739ddad79fd928acf317c041",
+      "schema_hash": "4bff91f03579fbe1bc1b1bcf491aa09319e66421ebb98f420a4d7107c1ecf664",
+      "stage": "wrangled",
+      "label": "data_wrangled",
+      "last_dataset_id": "wrangled_ba1fe00c",
+      "updated_ts": 1771406782.225795,
+      "artifacts": {
+        "eda_reports": {
+          "reports": {},
+          "turn_idx": 1,
+          "created_ts": 1771406782.225795
+        }
+      }
+    }
+  },
+  "updated_ts": 1771406782.225795
+}
